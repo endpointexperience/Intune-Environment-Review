@@ -49,6 +49,13 @@ work together.
 - [ ] Review how expedited quality updates are handled
 - [ ] Review assignments and exclusions
 - [ ] Verify that administrators understand when expedited updates should be used
+- [ ] If Hotpatch is enabled, verify that an eligible pilot device is on the required baseline
+- [ ] Check whether pilot reporting distinguishes an expected baseline restart from a failed or pending quality update
+
+A Hotpatch policy can still deliver a baseline update that requires a restart,
+including to a device that is behind the baseline in a Hotpatch month. During a
+pilot, compare the expected update with the installed update and restart state
+before expanding the assignment. See [Microsoft's Intune Hotpatch guidance](https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-hotpatch).
 
 ### Driver updates
 
